@@ -10,6 +10,7 @@ Turn any single-person clip into a camera-free 3D mannequin (`0° -> +145°` orb
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/blackai-dev/orbit-mannequin/blob/main/colab/Orbit_Mannequin_Colab.ipynb)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-16a34a?style=flat-square)](LICENSE)
+[![Tests](https://github.com/blackai-dev/orbit-mannequin/actions/workflows/tests.yml/badge.svg)](https://github.com/blackai-dev/orbit-mannequin/actions/workflows/tests.yml)
 [![Zero SMPL-X](https://img.shields.io/badge/SMPL--X-Zero%20Required-2563eb?style=flat-square)](#license-boundary)
 [![Weights: BYOW](https://img.shields.io/badge/Weights-BYOW%20(None%20Bundled)-475569?style=flat-square)](THIRD_PARTY_NOTICES.md)
 

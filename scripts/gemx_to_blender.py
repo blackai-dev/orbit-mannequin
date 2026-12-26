@@ -6,8 +6,22 @@ Preserves all 77 SOMA joints so Blender can run 3D orbit cameras and optional ha
 """
 import argparse
 import json
+import math
 import numpy as np
-from scipy.ndimage import gaussian_filter1d
+
+
+def _gauss1d(arr: np.ndarray, sigma: float) -> np.ndarray:
+    if sigma <= 1e-6 or len(arr) <= 1:
+        return arr.copy()
+    rad = max(1, int(math.ceil(3.0 * sigma)))
+    xs = np.arange(-rad, rad + 1, dtype=np.float64)
+    ker = np.exp(-0.5 * (xs / sigma) ** 2)
+    ker /= ker.sum()
+    padded = np.pad(arr.astype(np.float64), (rad, rad), mode="edge")
+    out = np.zeros_like(arr, dtype=np.float64)
+    for k_i, w in enumerate(ker):
+        out += w * padded[k_i : k_i + len(arr)]
+    return out.astype(arr.dtype)
 
 FRONT_YAW_DEG = 180.0
 SRC_FPS = 30.0
@@ -51,7 +65,7 @@ def convert(verts_y: np.ndarray, joints_y: np.ndarray, conf=None, floor_sigma: f
     idx = np.arange(len(v))
     ok = ~np.isnan(resid)
     resid = np.interp(idx, idx[ok], resid[ok])
-    dz = gaussian_filter1d(np.clip(resid, -0.15, 0.15), floor_sigma, mode="nearest")
+    dz = _gauss1d(np.clip(resid, -0.15, 0.15), floor_sigma)
     off = (floor + dz).astype(np.float32)
     v[:, :, 2] -= off[:, None]
     j[:, :, 2] -= off[:, None]

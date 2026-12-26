@@ -71,6 +71,7 @@ ln -s ~/projects/orbit-mannequin/skills/orbit-mannequin ~/.claude/skills/orbit-m
 
 It ships with:
 - [`SKILL.md`](skills/orbit-mannequin/SKILL.md) : end-to-end 3D orbit extraction & rendering procedure
+- [`references/poetic-director.md`](skills/orbit-mannequin/references/poetic-director.md) : poetic cinema aesthetic baseline, 4-beat secondary physics (silk/snow/petals/blades), and 3-act multi-shot bookend assembly (`2.00:1` scope + `-16.8 LUFS`)
 - [`references/adapters/minimax-h3.md`](skills/orbit-mannequin/references/adapters/minimax-h3.md) & [`references/adapters/seedance-25.md`](skills/orbit-mannequin/references/adapters/seedance-25.md) : engine-specific recipes and cost trade-offs
 - [`references/pitfalls.md`](skills/orbit-mannequin/references/pitfalls.md) : real failure modes (`onnxruntime-gpu` CPU fallback, `24.00fps` `17k+5` drift, stock vs uncensored Qwen3VL bleed, late-orbit hand swaps)
 
@@ -98,6 +99,7 @@ orbit-mannequin/
 └── skills/orbit-mannequin/
     ├── SKILL.md
     └── references/
+        ├── poetic-director.md
         ├── pitfalls.md
         └── adapters/
             ├── minimax-h3.md

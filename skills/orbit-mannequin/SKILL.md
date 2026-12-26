@@ -53,7 +53,8 @@ Use this skill when the user wants to extract clean 3D human motion from a video
 
 4. **Send to Downstream Video Engine**
    - For **MiniMax H3** (self-hosted ComfyUI `$0.24` / clip): read `references/adapters/minimax-h3.md`.
-   - For **Seedance 2.5 + RelayVSR x2** (`$1.72` / clip, strongest 3D handedness & orbit pose lock): read `references/adapters/seedance-25.md`.
+   - For **Seedance 2.5 / 2.6 + RelayVSR x2** (`$1.72` / clip, strongest 3D handedness & orbit pose lock): read `references/adapters/seedance-25.md`.
+   - For **Poetic Cinema Prompting, 4-Beat Secondary Physics & Multi-Shot Bookend Assembly** (Song Dynasty ink-painting / Nordic rain aesthetics, silk & snow lag physics, `2.00:1` Univisium scope, `fps=24,settb=1/24` `xfade` finishing): read `references/poetic-director.md`.
    - Before debugging artifacts, check `references/pitfalls.md`.
 
 ## Guardrails

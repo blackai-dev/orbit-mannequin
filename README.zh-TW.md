@@ -69,8 +69,9 @@ git clone https://github.com/blackai-dev/orbit-mannequin.git ~/projects/orbit-ma
 ln -s ~/projects/orbit-mannequin/skills/orbit-mannequin ~/.claude/skills/orbit-mannequin
 ```
 
-裡面已經幫你整理好實戰踩坑紀錄：
+裡面已經幫你整理好實戰踩坑紀錄與美學導演指南：
 - [`SKILL.md`](skills/orbit-mannequin/SKILL.md) ：端到端 3D 環繞運鏡與渲染流程
+- [`references/poetic-director.md`](skills/orbit-mannequin/references/poetic-director.md) ：唯美派電影感導演指南（宋畫雪庭／北歐雨夜美學、衣袖與飛雪四拍次級物理、三幕頭尾混剪 `2.00:1` 寬銀幕＋`-16.8 LUFS` 音訊）
 - [`references/adapters/minimax-h3.md`](skills/orbit-mannequin/references/adapters/minimax-h3.md) 與 [`references/adapters/seedance-25.md`](skills/orbit-mannequin/references/adapters/seedance-25.md) ：雙引擎實測參數與省錢配方
 - [`references/pitfalls.md`](skills/orbit-mannequin/references/pitfalls.md) ：真實翻車點整理（`onnxruntime-gpu` 靜默退回 CPU、`24.00fps` `17k+5` 音畫漂移、非原版 Qwen3VL 滲色、145° 換手 bug）
 
